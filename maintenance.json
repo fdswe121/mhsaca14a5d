@@ -1,9 +1,9 @@
 {
   "maintenance": {
-    "mode": 2,
-    "reason": "",
-    "reason_en": "",
-    "start_time": "20261205-08:28",
-    "end_time": "20261207-12:00"
+    "mode": 1,
+    "reason": "更换电脑",
+    "reason_en": "Replace computer",
+    "start_time": "20261227-12:00",
+    "end_time": "20261227-17:00"
   }
 }
